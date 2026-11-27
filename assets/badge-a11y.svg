@@ -1,0 +1,27 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="55"
+    height="33"
+    viewBox="0 0 55 33"
+    role="img"
+    aria-label="A11Y"
+>
+    <rect
+        x="4"
+        y="4"
+        width="47"
+        height="25"
+        rx="3"
+        fill="#7B9BB8"
+    />
+    <text
+        x="27.5"
+        y="17.5"
+        fill="#313125"
+        font-family="Ubuntu, sans-serif"
+        font-size="13"
+        font-weight="500"
+        text-anchor="middle"
+        dominant-baseline="middle"
+    >A11Y</text>
+</svg>

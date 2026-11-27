@@ -1,0 +1,27 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="53"
+    height="33"
+    viewBox="0 0 53 33"
+    role="img"
+    aria-label="NPM"
+>
+    <rect
+        x="4"
+        y="4"
+        width="45"
+        height="25"
+        rx="3"
+        fill="#CFCFC9"
+    />
+    <text
+        x="26.5"
+        y="17.5"
+        fill="#5D5D55"
+        font-family="Ubuntu, sans-serif"
+        font-size="13"
+        font-weight="500"
+        text-anchor="middle"
+        dominant-baseline="middle"
+    >NPM</text>
+</svg>
